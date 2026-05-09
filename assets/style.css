@@ -1,0 +1,638 @@
+/*=========== RESET ============*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+/*=========== ########## ============*/
+ 
+ 
+/*=========== ESTILOS GLOBAIS ============*/
+span {
+    color: #4da6ff;
+}
+ 
+button {
+    background-color: #4da6ff;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+/*=========== ########## ============*/
+ 
+ 
+/*  ############ HEADER ##################*/
+#headerContainer {
+    display: flex;
+    height: 600px;
+}
+ 
+#headerBox1 {
+    width: 30%;
+    background-color: #0d1b3e;
+    color: white;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+ 
+#title .titulo-curriculo {
+    font-size: 26px;
+    color: #7a9cc5;
+}
+ 
+#title .titulo-portfolio {
+    font-size: 34px;
+    font-weight: bold;
+}
+ 
+.social p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #7a9cc5;
+}
+ 
+.icons {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.icons a {
+    color: white;
+    text-decoration: none;
+}
+
+.icons i {
+    font-size: 34px;
+}
+ 
+#headerBox2 {
+    width: 70%;
+    background-color: #071028;
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+ 
+.content p {
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: #7a9cc5;
+}
+ 
+.content .destaque1 {
+    font-size: 38px;
+    font-weight: bold;
+    color: white;
+}
+ 
+.content .destaque2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+}
+ 
+.content .descricao {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+
+.image {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 100%;
+}
+
+.image img {
+    width: 320px;
+    height: 520px;
+    object-fit: contain;
+    display: block;
+}
+/*=========== ########## ============*/
+ 
+ 
+/*  ############ CONTAINER2 ##################*/
+.container2 {
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+    padding: 60px;
+    background-color: #ffffff;
+    align-items: center;
+}
+ 
+
+.container2 img {
+    width: 380px;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+    flex-shrink: 0;
+}
+ 
+.container2 h2 {
+    font-size: 29px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+ 
+.container2 p {
+    font-size: 20px;
+    color: #555;
+    line-height: 1.8;
+}
+/*=========== ########## ============*/
+ 
+ 
+/*  ############ CONTAINER CARDS ##################*/
+.containerCards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 60px 40px;
+    background-color: #0d1b3e;
+}
+ 
+.card {
+    background-color: #071028;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+    gap: 12px;
+}
+ 
+.card i {
+    font-size: 34px;
+    color: #4da6ff;
+}
+ 
+.card-titulo {
+    font-weight: bold;
+    color: white;
+    font-size: 17px;
+}
+ 
+.card-texto {
+    font-size: 15px;
+    color: #7a9cc5;
+    line-height: 1.6;
+}
+/*=========== ########## ============*/
+
+/*  ############ CONTAINER ESTATISTICAS ##################*/
+.containerEstatisticas {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    background-color: #071028;
+    color: white;
+}
+ 
+.estatisticasTexto {
+    width: 45%;
+}
+ 
+.estatisticasTexto .texto-titulo {
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+ 
+.estatisticasTexto .texto-descricao {
+    font-size: 20px;
+    color: #7a9cc5;
+    line-height: 1.8;
+}
+ 
+.estatisticasNumeros {
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+}
+ 
+.numero {
+    text-align: center;
+}
+ 
+.numero strong {
+    font-size: 54px;
+    color: #4da6ff;
+}
+ 
+.numero p {
+    font-size: 20px;
+    color: #7a9cc5;
+    margin-top: 5px;
+}
+/*=========== ########## ============*/
+
+/*  ############ CONTAINER HABILIDADES ##################*/
+.containerHabilidades {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 50px;
+    background-color: #ffffff;
+}
+ 
+.habilidadesLinha {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 60px;
+}
+
+.habilidade {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+ 
+
+.habilidade img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    display: block;
+}
+ 
+.habilidade p {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+/*=========== ########## ============*/
+ 
+ 
+/*  ############ CONTAINER INVERTIDO ##################*/
+.containerInvertido {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 60px;
+    padding: 60px;
+    background-color: #ffffff;
+}
+ 
+.containerInvertido .texto {
+    width: 50%;
+}
+ 
+.containerInvertido h3 {
+    font-size: 20px;
+    color: #aaa;
+    margin-bottom: 8px;
+}
+ 
+.containerInvertido h2 {
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #071028;
+}
+ 
+.containerInvertido p {
+    font-size: 20px;
+    color: #555;
+    line-height: 1.8;
+}
+ 
+
+.containerInvertido img {
+    width: 100%;
+    max-width: 600px;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.containerInvertidoEscuro {
+    background-color: #0d1b3e;
+}
+
+.containerInvertidoEscuro h3 {
+    color: #7a9cc5;
+}
+
+.containerInvertidoEscuro h2 {
+    color: white;
+}
+
+.containerInvertidoEscuro p {
+    color: #7a9cc5;
+}
+/*=========== ########## ============*/
+ 
+ 
+/*  ############ CONTAINER SOBRE ##################*/
+.containerSobre {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 60px;
+    padding: 60px;
+    background-color: #f5f5f5;
+}
+ 
+
+.containerSobre img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-radius: 0;
+    flex-shrink: 0;
+}
+ 
+.containerSobre h3 {
+    font-size: 20px;
+    color: #aaa;
+    margin-bottom: 8px;
+}
+ 
+.containerSobre p {
+    font-size: 20px;
+    color: #555;
+    line-height: 1.8;
+    margin-top: 8px;
+}
+/*=========== ########## ============*/
+ 
+ 
+/*  ############ FOOTER ##################*/
+#footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 60px;
+    background-color: #0d1b3e;
+    color: white;
+}
+ 
+#footerMarca .marca-label {
+    font-size: 20px;
+    color: #7a9cc5;
+    margin-bottom: 6px;
+}
+ 
+#footerMarca .marca-nome {
+    font-size: 27px;
+    font-weight: bold;
+}
+ 
+#footerContato {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+ 
+.contatoItem {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+ 
+.contatoItem i {
+    font-size: 20px;
+    color: #4da6ff;
+    width: 20px;
+}
+ 
+.contatoItem p {
+    font-size: 20px;
+    color: #7a9cc5;
+}
+/*=========== ########## ============*/
+
+
+/*  ############ RESPONSIVIDADE  ##################*/
+
+/*  ############ TABLET  ##################*/
+@media (max-width: 1024px) {
+ 
+    #headerContainer {
+        height: auto;
+    }
+ 
+    #headerBox1 {
+        width: 35%;
+        padding: 25px;
+    }
+ 
+    #headerBox2 {
+        width: 65%;
+        padding: 30px;
+    }
+ 
+    .content .destaque1 {
+        font-size: 29px;
+    }
+ 
+    .content .destaque2 {
+        font-size: 27px;
+    }
+ 
+    .image img {
+        width: 240px;
+        height: 360px;
+    }
+ 
+    .container2 {
+        flex-direction: column;
+        padding: 40px;
+        gap: 30px;
+    }
+ 
+    .container2 img {
+        width: 100%;
+        height: 250px;
+    }
+ 
+    .containerCards {
+        padding: 40px 20px;
+        gap: 20px;
+    }
+ 
+    .containerEstatisticas {
+        flex-direction: column;
+        gap: 40px;
+        padding: 40px;
+        text-align: center;
+    }
+ 
+    .estatisticasTexto {
+        width: 100%;
+    }
+ 
+    .containerInvertido {
+        flex-direction: column;
+        padding: 40px;
+        gap: 30px;
+    }
+ 
+    .habilidadesLinha {
+        gap: 40px;
+    }
+ 
+    .containerInvertido .texto {
+        width: 100%;
+    }
+ 
+    .containerInvertido img {
+        width: 100%;
+        height: 250px;
+    }
+ 
+    .containerSobre {
+        flex-direction: column;
+        padding: 40px;
+        text-align: center;
+    }
+ 
+    #footer {
+        flex-direction: column;
+        gap: 40px;
+        padding: 40px;
+        text-align: center;
+    }
+ 
+}
+/*=========== ########## ============*/
+ 
+ 
+/*  ############  MOBILE  ##################*/
+@media (max-width: 600px) {
+ 
+    #headerContainer {
+        flex-direction: column-reverse;
+        height: auto;
+    }
+ 
+    #headerBox1 {
+        width: 100%;
+        padding: 25px 20px;
+    }
+ 
+    #headerBox2 {
+        width: 100%;
+        padding: 30px 20px;
+    }
+ 
+    .content .destaque1 {
+        font-size: 27px;
+    }
+ 
+    .content .destaque2 {
+        font-size: 20px;
+    }
+ 
+    .image {
+        display: none;
+    }
+ 
+    .container2 {
+        flex-direction: column;
+        padding: 30px 20px;
+        gap: 20px;
+    }
+ 
+    .container2 img {
+        width: 100%;
+        height: 200px;
+    }
+ 
+    .containerCards {
+        flex-direction: column;
+        padding: 30px 20px;
+        gap: 20px;
+    }
+ 
+    .card {
+        width: 100%;
+    }
+ 
+    .containerEstatisticas {
+        flex-direction: column;
+        padding: 30px 20px;
+        gap: 30px;
+        text-align: center;
+    }
+ 
+    .estatisticasTexto {
+        width: 100%;
+    }
+ 
+    .estatisticasNumeros {
+        gap: 30px;
+    }
+ 
+    .containerHabilidades {
+        gap: 25px;
+        padding: 30px 20px;
+    }
+
+    .habilidadesLinha {
+        gap: 30px;
+    }
+ 
+    .containerInvertido {
+        flex-direction: column;
+        padding: 30px 20px;
+        gap: 20px;
+    }
+ 
+    .containerInvertido .texto {
+        width: 100%;
+    }
+ 
+    .containerInvertido img {
+        width: 100%;
+        height: 200px;
+    }
+ 
+    .containerSobre {
+        flex-direction: column;
+        padding: 30px 20px;
+        text-align: center;
+    }
+ 
+    .containerSobre img {
+        width: 140px;
+        height: 140px;
+    }
+ 
+    #footer {
+        flex-direction: column;
+        gap: 30px;
+        padding: 30px 20px;
+        text-align: center;
+    }
+ 
+}
+/*=========== ########## ============*/
